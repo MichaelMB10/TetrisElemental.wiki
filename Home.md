@@ -11,6 +11,7 @@ Videojuego interactivo de tipo Tetris desarrollado en **Java** con arquitectura 
 * Patrón DAO / DTO
 
 Desarrollado por: Michael Esteban Bolaños Cárdenas (Estudiante de Ingeniería de Sistemas)
+
 [Requerimientos](Requerimientos)
 
 [Vista Conceptual](VistaConceptual)

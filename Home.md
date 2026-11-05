@@ -1,17 +1,21 @@
-## Analisis
+## Análisis
 # Proyecto Tetris Elemental
 
-Videojuego interactivo de tipo Tetris desarrollado en **Java** con arquitectura en capas, mecánicas de multijugador local 1v1, piezas elementales especiales (Fuego y Hielo), física de gravedad en cascada y persistencia de datos mediante el patrón **DAO / DTO** conectado a una base de datos local.
+Videojuego interactivo de tipo Tetris desarrollado en **Java** con arquitectura limpia y modular, mecánicas de multijugador local 1v1, piezas elementales especiales, física de gravedad en cascada y persistencia de datos mediante el patrón **DAO / DTO** conectado a una base de datos relacional local.
 
 ## Componentes técnicos
 
-* Lenguaje Java
-* IntelliJ IDEA
-* Interfaz Swing
-* Patrón DAO / DTO
+- Lenguaje Java (JDK 17+)
+- Entorno de desarrollo IntelliJ IDEA
+- Interfaz gráfica Swing / Componentes personalizados
+- Arquitectura basada en principios SOLID y Patrón DAO / DTO
 
-Desarrollado por: Michael Esteban Bolaños Casas (Estudiante de Ingeniería de Sistemas)
+Desarrollado por: Michael Esteban Bolaños Casas (Estudiante de Ingeniería de Sistemas - Universidad Libre)
 
-[Requerimientos](Requerimientos)
+---
 
-[Vista Conceptual](VistaConceptual)
+## Navegación de Documentación
+
+[Requerimientos](Requerimientos)  
+[Vista Conceptual](VistaConceptual)  
+[Pruebas Unitarias TDD](Tests)
